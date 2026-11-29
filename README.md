@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🚦 Urban Traffic Management: Pattern Mining and Congestion Prediction Using Data Mining Techniques
 
 Interactive Streamlit dashboard (Python · Streamlit · Scikit-learn · Pandas · Plotly) for traffic analysis,
@@ -40,3 +41,6 @@ src/data_generator.py  dataset generator   |  src/ml_models.py  training / evalu
 src/utils.py           routes, alerts, messages, report builder
 data/traffic_data.csv  dataset             |  .streamlit/config.toml  theme
 ```
+=======
+# urban-traffic-management
+>>>>>>> f3eb35d5420b2b57dfc71b2b06e6ca2dd42e97c9
